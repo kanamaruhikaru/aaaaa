@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ギャラリー｜𝑮𝑶𝑵𝑴𝑨𝑪𝑯𝑰𝑵𝑬...</title>
+    <style>
+        body { font-family: 'Helvetica Neue', Arial, sans-serif; background-color: #0b0f19; color: #e0e6ed; margin: 0; padding: 0; }
+        header { background: #161f30; border-bottom: 1px solid #1f2d44; padding: 15px 20px; display: flex; justify-content: space-between; align-items: center; }
+        header h1 { font-size: 1.8rem; color: #00ff66; text-shadow: 0 0 10px rgba(0, 255, 102, 0.6); margin: 0; }
+        #global_navi ul { list-style: none; margin: 0; padding: 0; display: flex; gap: 20px; }
+        #global_navi a { color: #e0e6ed; text-decoration: none; font-weight: bold; }
+        #global_navi .current a { color: #00ff66; }
+        #global_navi a:hover { color: #00ff66; }
+        .container { max-width: 850px; margin: 40px auto; background: #161f30; padding: 30px; border-radius: 15px; border: 1px solid #1f2d44; }
+        h2 { font-size: 1.8rem; color: #00ff66; border-bottom: 2px solid #00ff66; padding-bottom: 8px; }
+        .gallery_grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 20px; }
+        .gallery_item { margin: 0; background: #111827; padding: 10px; border-radius: 10px; border: 1px solid #1f2d44; text-align: center; }
+        .gallery_item img { max-width: 100%; height: auto; border-radius: 50px; border-radius: 5px; }
+        .gallery_item figcaption { font-size: 0.9rem; color: #00ff66; margin-top: 8px; }
+        @media (max-width: 600px) { .gallery_grid { grid-template-columns: 1fr; } }
+        footer { text-align: center; padding: 20px; background: #111827; margin-top: 40px; color: #888; }
+    </style>
+</head>
+<body>
+
+  <header>
+    <h1>𝑮𝑶𝑵𝑴𝑨𝑪𝑯𝑰𝑵𝑬...</h1>
+    <nav id="global_navi">
+      <ul>
+        <li><a href="gallery.html">HOME</a></li>
+        <li><a href="course.html">講座案内</a></li>
+        <li class="current"><a href="gallery.html">ギャラリー</a></li>
+        <li><a href="access.html">アクセス</a></li>
+        <li><a href="contact.html">お問い合わせ</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="container">
+    <h2>Gallery</h2>
+    <p>GON選手の軌跡や配信、厳選されたデバイスコレクションの写真館です。</p>
+    
+    <div class="gallery_grid">
+      <figure class="gallery_item">
+        <img src="images/gon2.jpg" alt="VCJ 優勝トロフィー" onerror="this.src='https://placehold.co';">
+        <figcaption>VCJ 2024 Split 1 優勝の瞬間</figcaption>
+      </figure>
+      <figure class="gallery_item">
+        <img src="images/gon3.jpg" alt="愛用デバイス" onerror="this.src='https://placehold.co';">
+        <figcaption>今週のガチ検証デバイスたち</figcaption>
+      </figure>
+      <figure class="gallery_item">
+        <img src="images/gon_live.jpg" alt="配信風景" onerror="this.src='https://placehold.co';">
+        <figcaption>大盛り上がりの深夜配信の様子</figcaption>
+      </figure>
+      <figure class="gallery_item">
+        <img src="images/gon_fennel.jpg" alt="チーム写真" onerror="this.src='https://placehold.co';">
+        <figcaption>FENNEL加入時のオフィシャルショット</figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <footer><small>&copy; 2026 GON Fan Page.</small></footer>
+</body>
+</html>

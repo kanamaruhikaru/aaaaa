@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>𝑮𝑶𝑵𝑴𝑨𝑪𝑯𝑰𝑵𝑬...について</title>
+    <style>
+        /* 全体の背景と文字（ダーク＆ゲーミング） */
+        body { 
+            font-family: 'Helvetica Neue', Arial, sans-serif; 
+            background-color: #0b0f19; 
+            color: #e0e6ed; 
+            margin: 0;
+            padding: 20px 10px;
+        }
+
+        /* メインコンテナ */
+        .container { 
+            max-width: 850px; 
+            margin: 0 auto; 
+            background: #161f30; 
+            padding: 30px; 
+            border-radius: 15px;
+            box-shadow: 0 0 20px rgba(0, 255, 102, 0.2); /* ほんのり緑に光る */
+            border: 1px solid #1f2d44;
+        }
+
+        /* メインタイトル */
+        h1 {
+            font-size: 3rem;
+            color: #00ff66;
+            text-shadow: 0 0 10px rgba(0, 255, 102, 0.6);
+            margin-bottom: 5px;
+            letter-spacing: 2px;
+        }
+
+        .catchphrase {
+            font-size: 1.2rem;
+            font-weight: bold;
+            color: #ffffff;
+            margin-bottom: 25px;
+            letter-spacing: 1px;
+        }
+
+        /* 見出し（H2）の装飾 */
+        h2 {
+            font-size: 1.8rem;
+            color: #00ff66;
+            border-bottom: 2px solid #00ff66;
+            padding-bottom: 8px;
+            margin-top: 40px;
+            text-align: left;
+            position: relative;
+        }
+
+        /* 箇条書きのドットを消す */
+        p, div { line-height: 1.6; }
+
+        /* 画像の基本設定 */
+        .oshi-img { 
+            max-width: 100%; 
+            height: auto; 
+            border-radius: 10px; 
+            border: 2px solid #1f2d44;
+            transition: transform 0.3s, border-color 0.3s;
+        }
+        /* 画像にマウスを乗せた時の演出 */
+        .oshi-img:hover {
+            transform: scale(1.02);
+            border-color: #00ff66;
+            box-shadow: 0 0 15px rgba(0, 255, 102, 0.5);
+        }
+
+        /* プロフィール部分（2カラムレイアウト） */
+        .profile-section {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            align-items: center;
+            text-align: left;
+            margin-top: 20px;
+        }
+        @media (max-width: 600px) {
+            .profile-section { grid-template-columns: 1fr; text-align: center; }
+        }
+
+        .profile-info {
+            background: #1f2d44;
+            padding: 20px;
+            border-radius: 10px;
+            border-left: 5px solid #00ff66;
+        }
+        .profile-info p {
+            margin: 10px 0;
+            font-size: 1.1rem;
+        }
+
+        /* 経歴セクション（タイムライン風） */
+        .history-list {
+            text-align: left;
+            background: #111827;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+        }
+        .history-item {
+            border-left: 2px solid #1f2d44;
+            padding-left: 15px;
+            margin-bottom: 15px;
+            position: relative;
+        }
+        .history-item::before {
+            content: '';
+            position: absolute;
+            left: -6px;
+            top: 5px;
+            width: 10px;
+            height: 10px;
+            background: #00ff66;
+            border-radius: 50%;
+        }
+        .history-item strong {
+            color: #00ff66;
+        }
+
+        /* 追加のギャラリー（画像の複数並び） */
+        .gallery {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+            margin-top: 15px;
+        }
+        @media (max-width: 600px) {
+            .gallery { grid-template-columns: 1fr; }
+        }
+
+        /* リンクボタン */
+        .links-container {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 25px;
+            flex-wrap: wrap;
+        }
+        .btn-link {
+            display: inline-block;
+            padding: 12px 30px;
+            background: transparent;
+            color: #00ff66;
+            border: 2px solid #00ff66;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            box-shadow: 0 0 10px rgba(0, 255, 102, 0.1);
+        }
+        .btn-link:hover {
+            background: #00ff66;
+            color: #0b0f19;
+            box-shadow: 0 0 20px rgba(0, 255, 102, 0.6);
+            transform: translateY(-3px);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <!-- メインヘッダー -->
+        <h1>GON</h1>
+        <p class="catchphrase">🔥 天下を取るのはGON 🔥</p>
+        
+        <!-- メイン画像 -->
+        <img src="images/gon4.jpg" alt="GONメイン画像" class="oshi-img">
+
+        <!-- プロフィールセクション（横並び構成） -->
+        <h2>Profile</h2>
+        <div class="profile-section">
+            <div class="profile-info">
+                <p><strong>名前：</strong> 原 健人 (Hara Kento)</p>
+                <p><strong>誕生日：</strong> 11月15日</p>
+                <p><strong>一言：</strong> 𝑮𝑶𝑵𝑴𝑨𝑪𝑯𝑰𝑵𝑬... 🤖</p>
+            </div>
+            <!-- ここにプロフィール横用の画像を追加（例: gon1.jpg） -->
+            <div>
+                <img src="images/gon1.jpg" alt="GONサブ画像1" class="oshi-img" onerror="this.style.display='none';">
+                <p style="font-size:0.8rem; color:#888; margin-top:5px;"></p>
+            </div>
+        </div>
+
+        <!-- 経歴セクション -->
+        <h2>Biography</h2>
+        <div class="history-list">
+            <div class="history-item">
+                <strong>2020年〜</strong>：VALORANT黎明期からアマチュアチーム「Nester」などで活躍。
+            </div>
+            <div class="history-item">
+                <strong>2021年〜2022年</strong>：「Crest Gaming Zst」などのプロチームを渡り歩き、実力を磨く。
+            </div>
+            <div class="history-item">
+                <strong>2023年</strong>：人気プロチーム「FENNEL（FL）」への加入を発表。チームの核として活躍の場を広げる。
+            </div>
+            <div class="history-item">
+                <strong style="color: #ff3366;">2024年</strong>：国内大会「VCJ 2024 Split 1」にて<span style="color:#ff3366; font-weight:bold;">見事優勝</span>！悲願の日本一に輝く。
+            </div>
+            <div class="history-item">
+                <strong>現在</strong>：面白すぎる配信やマニアックなデバイスレビュー動画でファンを魅了中！
+            </div>
+        </div>
+
+        <!-- ギャラリーセクション（画像をさらに追加したい場合） -->
+        <h2>Gallery</h2>
+        <div class="gallery">
+            <div>
+                <img src="images/gon2.jpg" alt="GONサブ画像2" class="oshi-img" onerror="this.style.display='none';">
+                <p style="font-size:0.8rem; color:#888;"></p>
+            </div>
+            <div>
+                <img src="images/gon3.jpg" alt="GONサブ画像3" class="oshi-img" onerror="this.style.display='none';">
+                <p style="font-size:0.8rem; color:#888;"></p>
+            </div>
+        </div>
+
+        <!-- 公式リンクボタン -->
+        <h2>Official Links</h2>
+        <div class="links-container">
+            <a href="https://www.youtube.com/@gon_vl" target="_blank" class="btn-link">YouTube Channel</a>
+            <a href="https://www.twitter.com/gonsan_vl" target="_blank" class="btn-link">公式X (Twitter)</a>
+        </div>
+    </div>
+
+</body>
+</html>
